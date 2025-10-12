@@ -28,10 +28,8 @@ Distance agreement (max abs diff on commonly reachable nodes): 8.540939e+01
 | \*\*                      | U\_final     | (unresolved)\*\* | —                                         | 2,048 | Nodes BMSSP left unprocessed |
 | **Max Abs Distance Diff** | 0            | 85.41            | Large error on overlapping reachable set  |       |                              |
 
-[alphaxiv](https://papers-pdfs.assets.alphaxiv.org/2504.17033v2.pdf)
 
-
-# POC Dotnet Project  
+## POC Dotnet Project  
 
 ## Overview  
 This project demonstrates a .NET-based implementation of a graph processing application. It includes a CLI interface for configuring the number of nodes, edges, and a random seed for generating graph data.  
@@ -69,3 +67,5 @@ BMSSP params: top-level l=2
 BMSSP: time=0.054503s, relaxations=26910, reachable=8788, B'=0, |U_final|=2048
 Distance agreement (max abs diff on commonly reachable nodes): 8.073533E+001
 ```
+
+[alphaxiv](https://papers-pdfs.assets.alphaxiv.org/2504.17033v2.pdf)
